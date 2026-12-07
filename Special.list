@@ -15,6 +15,23 @@ HOST-SUFFIX,allescoinc.com,CustomersWebsite
 HOST-SUFFIX,pgspartners.net,CustomersWebsite
 HOST-SUFFIX,proff.dk,CustomersWebsite
 
+# === Apple 账户认证 ===
+HOST,gsa.apple.com,DIRECT
+HOST,idmsa.apple.com,DIRECT
+HOST,appleid.apple.com,DIRECT
+
+# === App Store API / 商店地区 ===
+HOST,init.itunes.apple.com,DIRECT
+HOST,buy.itunes.apple.com,DIRECT
+HOST,apps.apple.com,DIRECT
+HOST,amp-api.apps.apple.com,DIRECT
+HOST,amp-api-edge.apps.apple.com,DIRECT
+HOST,storefront.apple.com,DIRECT
+
+# === 子域兜底（覆盖你没列全的 itunes 子域）===
+HOST-SUFFIX,itunes.apple.com,DIRECT
+HOST-SUFFIX,mzstatic.com,DIRECT
+
 # === Apple 服务直连（修复 storefront 反复切换 / accountsd 高 CPU）===
 HOST-SUFFIX,apple.com,DIRECT
 HOST-SUFFIX,itunes.com,DIRECT
